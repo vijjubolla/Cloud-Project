@@ -1,0 +1,9 @@
+
+# Files excluded from gcloud uploads
+.git
+.gitignore
+*.pyc
+__pycache__/
+.env
+*.log
+service_account.json
